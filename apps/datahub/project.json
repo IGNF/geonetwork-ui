@@ -17,6 +17,7 @@
         "tsConfig": "apps/datahub/tsconfig.app.json",
         "assets": [
           "apps/datahub/src/assets",
+          "apps/datahub/src/sitemap.xml",
           {
             "glob": "*",
             "input": "translations",
